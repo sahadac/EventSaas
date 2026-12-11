@@ -1,0 +1,6 @@
+{
+  "name": "EventSaaS - Multi-Company Event & Vendor Coordination",
+  "description": "Multi-tenant SaaS platform for event management companies, vendor coordination, enquiry approval, and operational progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
